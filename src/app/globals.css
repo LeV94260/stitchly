@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300..900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+body {
+  background-color: #F7F3EC;
+  color: #2B2B2E;
+}
+
+.btn-primary {
+  background-color: #2B2B2E;
+  color: #FFFEFB;
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  padding: 0.85rem 1.6rem;
+  border-radius: 100px;
+  transition: background-color 0.2s ease;
+  display: inline-block;
+  text-align: center;
+}
+
+.btn-primary:hover {
+  background-color: #C4623D;
+}
+
+.input-field {
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+  font-size: 0.95rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid rgba(43,43,46,0.15);
+  border-radius: 10px;
+  background-color: #F7F3EC;
+  color: #2B2B2E;
+}
+
+.input-field:focus-visible {
+  outline: 2px solid #C4623D;
+  outline-offset: 1px;
+}
